@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selayar Second</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="Index.css">
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">Selayar Second</a>
+
+    <i class="fa-solid fa-bars" id="menu-btn"></i>
+
+    <nav class="navbar">
+        <a href="#Beranda">Beranda</a>
+        <a href="#Tentang">Tentang</a>
+        <a href="#Products">Products</a>
+        <a href="#Penilaian">Penilaian</a>
+        <a href="#Kontak">Kontak</a>
+    </nav>
+
+    <div class="header-icons">
+        <i class="fa-solid fa-heart"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-user"></i>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="Beranda" id="Beranda">
+    <div class="content">
+        <h3>THRIFT BRANDED</h3>
+        <span>Terjangkau dan Original 100%</span>
+        <p>Menyediakan barang bekas branded yang terjangkau dan berkualitas. 
+        Jika ditemukan barang tidak original, bisa dikembalikan.</p>
+        <a href="http://shopee.co.id/slyr.second" class="btn">Belanja Sekarang</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section" id="Tentang">
+    <div class="about-container">
+        <div class="about-video">
+        <video src="slyr.mp4" autoplay muted loop playsinline></video>
+        </div>
+        <div class="about-text">
+            <h3>Tentang <span>Kami</span></h3>
+            <p>Selamat datang di <strong>Selayar Second</strong>, tempat fashion bertemu keberlanjutan! 
+            Kami menghadirkan koleksi pakaian berkualitas, unik, dan ramah lingkungan dengan harga terjangkau.</p>
+            <p>Tim kami siap membantu kamu menemukan item favorit, memberikan tips mix-and-match, dan memastikan pengalaman belanja menyenangkan. Kombinasi terbaik antara harga bersahabat dan fashion berkualitas selalu kami jaga.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Placeholder sections -->
+<section id="products" class="products">
+    <h2>Produk Kami</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="adibalok.jpg" alt="Flower 1" />
+        <h3>Adidas Bunga</h3>
+        <p class="price">Rp.250.000</p>
+        <a href="http://shopee.co.id/slyr.second" target="_blank" class="btn">Beli Sekarang</a>
+      </div>
+
+      <div class="product-card">
+        <img src="adibunga.jpg" alt="Flower 2" />
+        <h3>Adidas Balok</h3>
+        <p class="price">Rp.150.000</p>
+        <a href="http://shopee.co.id/slyr.second" target="_blank" class="btn">Beli Sekarang</a>
+      </div>
+
+      <div class="product-card">
+        <img src="island.jpg" alt="Flower 2" />
+        <h3>Stone Island</h3>
+        <p class="price">Rp.150.000</p>
+        <a href="http://shopee.co.id/slyr.second" target="_blank" class="btn">Beli Sekarang</a>
+      </div>
+
+      <div class="product-card">
+        <img src="stone.jpg" alt="Flower 2" />
+        <h3>Stone Island</h3>
+        <p class="price">Rp.150.000</p>
+        <a href="http://shopee.co.id/slyr.second" target="_blank" class="btn">Beli Sekarang</a>
+      </div>
+    </section>
+
+
+<section id="Penilaian" class="reviews-section">
+    <h2>Kata Mereka</h2>
+
+    <p class="review-desc">Berikut adalah beberapa bukti penilaian dan testimoni asli dari pembeli Shopee kami.</p>
+
+    <div class="review-grid">
+
+        <!-- Contoh 1 -->
+        <div class="review-card">
+            <img src="review1.jpg" alt="Review 1">
+        </div>
+
+        <!-- Contoh 2 -->
+        <div class="review-card">
+            <img src="review2.jpg" alt="Review 2">
+        </div>
+
+        <!-- Contoh 3 -->
+        <div class="review-card">
+            <img src="review3.jpg" alt="Review 3">
+        </div>
+
+        <div class="review-card">
+            <img src="review4.jpg" alt="Review 3">
+        </div>
+
+
+    </div>
+</section>
+
+<section id="Kontak" class="contact-section">
+    <h2>Hubungi Kami</h2>
+    <p class="contact-desc">Jika ada pertanyaan atau ingin order langsung, silakan hubungi kami melalui form berikut.</p>
+
+    <form class="contact-form" action="#" method="POST">
+        <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Aktif</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+        </div>
+
+        <div class="form-group">
+            <label for="wa">Nomor WhatsApp</label>
+            <input type="text" id="wa" name="wa" placeholder="Contoh: 08123456789" required>
+        </div>
+
+        <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-contact">Kirim Pesan</button>
+    </form>
+</section>
+
+<section class="sizechart-section">
+    <h2>Size Chart</h2>
+    <p class="size-desc">Panduan ukuran produk agar kamu bisa memilih size yang paling pas.</p>
+
+    <table class="size-table">
+        <tr>
+            <th>Size</th>
+            <th>Lebar Dada (cm)</th>
+            <th>Panjang Badan (cm)</th>
+            <th>Panjang Lengan (cm)</th>
+        </tr>
+
+        <tr>
+            <td>S</td>
+            <td>48</td>
+            <td>65</td>
+            <td>21</td>
+        </tr>
+
+        <tr>
+            <td>M</td>
+            <td>50</td>
+            <td>68</td>
+            <td>22</td>
+        </tr>
+
+        <tr>
+            <td>L</td>
+            <td>53</td>
+            <td>72</td>
+            <td>23</td>
+        </tr>
+
+        <tr>
+            <td>XL</td>
+            <td>56</td>
+            <td>75</td>
+            <td>24</td>
+        </tr>
+
+        <tr>
+            <td>XXL</td>
+            <td>59</td>
+            <td>78</td>
+            <td>25</td>
+        </tr>
+    </table>
+</section>
+
+<section class="list-section">
+    <h2>Keuntungan Belanja di Kami</h2>
+
+    <ul class="unordered-list">
+        <li>Barang original 100%.</li>
+        <li>Kondisi second masih mulus dan layak pakai.</li>
+        <li>Harga jauh lebih murah dari retail.</li>
+        <li>Pengemasan rapi dan aman.</li>
+        <li>Bisa return jika terbukti tidak original.</li>
+    </ul>
+</section>
+
+<section class="list-section">
+    <h2>Cara Berbelanja</h2>
+
+    <ol class="ordered-list">
+        <li>Pilih produk favorit kamu di bagian Produk Kami.</li>
+        <li>Klik tombol "Beli Sekarang" untuk menuju halaman Shopee.</li>
+        <li>Periksa deskripsi produk dan kondisi barang.</li>
+        <li>Lakukan checkout melalui Shopee dengan aman.</li>
+        <li>Tunggu paket dikirim dan nikmati barang terbaik kami.</li>
+    </ol>
+</section>
+
+<!-- POPUP AKUN -->
+<div class="account-popup" id="accountPopup">
+    <div class="account-box">
+        <span class="close-btn" id="closePopup">&times;</span>
+        <h2>Akun Kamu</h2>
+        <form class="account-form">
+            <label for="nama">Nama Lengkap:</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan Nama Anda" required>
+
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" placeholder="Masukkan Username Anda" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan Email Anda" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Masukkan Password Anda" required>
+
+      <label>Jenis Kelamin:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="jenis_kelamin" value="laki-laki" required> Laki-laki</label>
+        <label><input type="radio" name="jenis_kelamin" value="perempuan"> Perempuan</label>
+      </div>
+
+      <label for="agama">Agama:</label>
+      <select id="agama" name="agama" required>
+        <option value="" disabled selected>Pilih Agama</option>
+        <option value="islam">Islam</option>
+        <option value="kristen">Kristen</option>
+        <option value="budha">Budha</option>
+        <option value="katolik">Katolik</option>
+        <option value="hindu">Hindu</option>
+      </select>
+
+      <div class="buttons">
+        <input type="submit" value="Kirim">
+        <input type="reset" value="Hapus">
+      </div>
+        </form>
+    </div>
+</div>
+
+
+<script>
+    // Sticky header
+    window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        header.classList.toggle("scrolled", window.scrollY > 10);
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const navbar = document.querySelector(".navbar");
+
+    menuBtn.addEventListener("click", () => {
+        navbar.classList.toggle("active");
+        menuBtn.classList.toggle("fa-times");
+    });
+
+    // Close navbar when link clicked (mobile)
+    document.querySelectorAll(".navbar a").forEach(link => {
+        link.addEventListener("click", () => {
+            navbar.classList.remove("active");
+            menuBtn.classList.remove("fa-times");
+        });
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute("href"));
+            if(target){
+                target.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+        });
+    });
+
+    const userIcon = document.querySelector(".fa-user");
+const accountPopup = document.getElementById("accountPopup");
+const closePopup = document.getElementById("closePopup");
+userIcon.addEventListener("click", () => accountPopup.classList.add("active"));
+closePopup.addEventListener("click", () => accountPopup.classList.remove("active"));
+window.addEventListener("click", (e) => { if(e.target === accountPopup) accountPopup.classList.remove("active"); });
+
+</script>
+
+</body>
+</html>
